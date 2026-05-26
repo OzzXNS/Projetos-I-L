@@ -1,0 +1,12 @@
+- Criar um arquivo html
+    - Tela inicial vai apresentar o novo combate, combates salvos (login, criar nova conta ou inciar sem conta)
+        - No novo combate vai apresentar as interações para adicionar personagens combatentes (editar ou excluir incluso), a lista dos combatentes adicionador e o icone de iniciar combate.
+            - Dentro do combate, vai pedir para colocar o valor de iniciativa dos personagens e ao finalizar listar a ordem do turno.
+- Criar um index.js
+    - As funções que vamos precisar:
+        - Função de listar combates salvos
+            - Criar o objeto "combates salvos"
+        - Criar um novo combate
+            - Criar o objeto "combate"
+        - Criar um novo personagem
+            - Criar o objeto "personagem"
