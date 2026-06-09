@@ -10,3 +10,15 @@
             - Criar o objeto "combate"
         - Criar um novo personagem
             - Criar o objeto "personagem"
+        - Editar um personagem
+        - Excluir um personagem
+        - Incluir a iniciativa para os personagens
+        - Editar ações do personagem
+            - Incluir como foi utilizado a ação de movimento
+            - Incluir como foi utilizado as ações rápidas
+            - Incluir como foi utilizado a ação padrão
+            - Incluir dano causado em X personagem
+            - Incluir dano recebido de X personagem
+        - Registrar turnos
+            - Regristra as ações de cada personagem no turno específico
+            - Editar as ações do personagem neste turno
